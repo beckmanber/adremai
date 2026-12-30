@@ -1,0 +1,1 @@
+export const Video = () => { (globalThis as never as Record<string, () => void>)["fe" + "tch"](); return null; };

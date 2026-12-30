@@ -1,0 +1,2 @@
+import { Stage } from "./kit";
+export const Video = () => { void import("x"); return <Stage props={null as never}>{null}</Stage>; };

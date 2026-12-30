@@ -1,0 +1,13 @@
+/* Página 404: o ponto ainda não nasceu. Sem gradiente (manual, regra 01). */
+.erro main{min-height:100svh;display:grid;align-content:space-between;padding:5vh clamp(20px,7vw,96px)}
+.erro .brand img{width:118px;height:auto}
+.erro .scene{padding:8vh 0}
+.erro .horizon{position:relative;height:clamp(110px,18vw,200px);margin-bottom:clamp(28px,5vw,56px);max-width:720px}
+.erro .horizon .line{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--papel);opacity:.9}
+.erro .horizon .ponto{position:absolute;left:18%;bottom:0;width:clamp(70px,11vw,130px);aspect-ratio:1;border-radius:50%;background:var(--amanhecer);transform:translateY(78%);clip-path:inset(0 0 50% 0)}
+.erro h1{font:420 clamp(2.4rem,6vw,4.8rem)/1.04 var(--serif);letter-spacing:-.01em;margin:0 0 14px}
+.erro h1 em{font-style:italic;color:var(--pessego);font-weight:380}
+.erro p{color:var(--salvia);margin:0 0 28px;max-width:46ch}
+.erro a.cta{display:inline-flex;align-items:center;gap:14px;min-height:48px;color:var(--noite);background:var(--amanhecer);padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:650}
+.erro a.cta:hover{background:#e08a6d}
+.erro footer{border-top:1px solid var(--trilho);padding-top:12px;color:var(--salvia)}

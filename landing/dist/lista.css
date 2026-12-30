@@ -1,0 +1,114 @@
+@import url(brand.css);
+#lista, #lista-dialog, .lista-page {color:#f5f3e9;font:16px/1.5 var(--sans);--ink:#f5f3e9;color-scheme:dark}
+#lista *, #lista-dialog *, .lista-page * {box-sizing:border-box}
+#lista-dialog {box-sizing:border-box}
+.lista-copy h2,.lista-form h2,.lista-form h1 {font-family:var(--serif);font-weight:420;letter-spacing:-.01em}
+.lista-copy em,.lista-form em {font:italic 380 1em/1.04 var(--serif);letter-spacing:-.01em}
+.lista-copy small,.lista-form small {display:flex;align-items:center;gap:12px;font:500 11px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#d97757}
+.lista-copy small::before,.lista-form small::before {content:"";width:25px;height:1px;background:currentColor}
+.lista-button {text-decoration:none}
+.lista-button:focus-visible {outline:2px solid #edaa92;outline-offset:5px}
+#lista {
+  --scroll-progress: 1;
+  position: relative;
+  isolation: isolate;
+  padding: clamp(88px, 12vw, 180px) 6vw;
+  overflow: hidden;
+  background: #121310;
+  text-align: center;
+}
+#lista::before {
+  content: "";
+  position: absolute;
+  inset: 0 6vw auto;
+  height: 1px;
+  background: #3a352e;
+  opacity: .55;
+  transform: scaleX(calc(.15 + var(--scroll-progress) * .85));
+}
+.lista-copy {max-width:1100px; margin:auto}
+.lista-copy small {justify-content:center}
+.lista-copy h2 {
+  font-size: clamp(56px, 7.7vw, 112px);
+  margin: 40px 0 28px;
+  line-height:1.04;
+}
+.lista-copy h2 span,.lista-copy h2 em {display:block}
+.lista-copy h2 span {
+  transform:translateX(calc((1 - var(--scroll-progress)) * -28px));
+}
+.lista-copy h2 em {
+  transform:translateX(calc((1 - var(--scroll-progress)) * 28px));
+}
+.lista-copy em,.lista-form em {color:#edaa92}
+.lista-copy p,.lista-form p {max-width:39ch; color:#c6c7bb; line-height:1.6}
+.lista-copy p {margin:0 auto 22px}
+.lista-button {display:inline-flex; align-items:center; justify-content:space-between; gap:2rem; border:none; border-radius:3rem; min-height:52px; padding:12px 22px; background:#d97757; color:#121310; line-height:1.3; font-family:inherit; font-size:16px; font-weight:600; cursor:pointer}
+.lista-copy .lista-button {margin-top:12px}
+.lista-button:hover {background:#e08a6d}
+.lista-button span {font-size:1.35em}
+#lista-dialog,.lista-page main {width:min(460px,calc(100% - 32px));padding:clamp(26px,5vw,48px);background:#1e1b18;border:1px solid #3a352e;border-radius:16px;color:var(--ink)}
+#lista-dialog {max-height:calc(100dvh - 24px);overflow:auto}
+#lista-dialog::backdrop {background:rgb(10 9 7 / .8)}
+html:has(#lista-dialog[open]) {overflow:hidden}
+.lista-close {position:absolute;right:8px;top:8px;width:44px;height:44px;font-size:26px;line-height:1;color:var(--ink);background:none;border:none;cursor:pointer}
+.lista-form h2,.lista-form h1 {font-size:clamp(46px,6vw,65px);margin:26px 0 12px}
+.lista-form label {display:block;margin:24px 0 8px;font-weight:600}
+.lista-form input {width:100%;padding:14px 16px;color:var(--ink);background:#121310;border:1px solid #4d473e;border-radius:8px;font:inherit;font-size:16px}
+.lista-form .lista-button {width:100%;margin-top:16px}
+.lista-form .lista-feedback {margin:14px 0 0}
+.lista-feedback:empty {display:none}
+.lista-form :focus-visible,.lista-close:focus-visible {outline:2px solid #d97757;outline-offset:3px}
+.lista-page {min-height:100svh;display:grid;place-items:center;padding-block:18px}
+.lista-page main>a {display:inline-block;margin-top:24px}
+@media(max-width:700px) {
+  #lista {padding:76px 6vw 88px}
+  .lista-copy h2 {font-size:clamp(47px,10.5vw,72px);margin:32px 0 24px}
+  .lista-copy h2 span {max-width:14ch;margin:auto}
+  .lista-copy p {max-width:30ch}
+}
+@media(prefers-reduced-motion:reduce) {
+  .lista-copy h2 span,.lista-copy h2 em,#lista::before {transform:none}
+}
+
+.lista-copy h2 {font-size:clamp(48px,7.2vw,104px)}
+.lista-form h2,.lista-form h1 {font-size:clamp(38px,4vw,49px);line-height:1.05}
+@media(max-width:760px){.lista-copy h2 {font-size:clamp(41px,10vw,70px)}}
+
+/* Adremai: campo-armadilha, aviso de uso, estados e página sem JavaScript */
+.lista-hp {position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}
+.lista-form .lista-aviso {margin:14px 0 0;font-size:13px;line-height:1.5;color:#a5a499}
+.lista-form input[aria-invalid=true] {border-color:#ef8f73}
+.lista-form.enviando .lista-button {opacity:.7;cursor:progress}
+.lista-form.sucesso .lista-feedback {color:#edaa92;font-weight:600}
+.lista-form.erro .lista-feedback {color:#ffb39c}
+.lista-page {margin:0;background:#121310}
+.lista-page main>a {color:#edaa92}
+.lista-estado {display:none;margin:14px 0 0;font-weight:600}
+.lista-estado:target {display:block}
+#confirmado {color:#edaa92}
+#erro {color:#ffb39c}
+#lista-dialog {width:min(500px,calc(100% - 32px))}
+.lista-form h2,.lista-form h1 {font-size:clamp(38px,3.6vw,46px)}
+/* Dupla confirmação, Turnstile e política */
+.lista-form .lista-aviso a,.lista-form .lista-consentimento a {color:#edaa92;text-decoration:underline}
+.lista-form .lista-consentimento {margin:18px 0 0;font-size:14px;line-height:1.6;color:#c6c7bb;max-width:none}
+.lista-form .lista-consentimento strong {color:#f5f3e9}
+.lista-ts:empty {display:none}
+.lista-ts {margin-top:14px}
+.lista-page .lista-form>.lista-button {width:auto;margin-top:22px}
+.lista-page main {position:relative}
+.politica {width:min(760px,calc(100% - 32px));margin:0 auto;padding:clamp(40px,7vw,90px) 0 80px;color:#f5f3e9;font:16px/1.65 var(--sans)}
+.politica small {display:flex;align-items:center;gap:12px;font:500 11px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#d97757}
+.politica small::before {content:"";width:25px;height:1px;background:currentColor}
+.politica h1 {font-family:var(--serif);font-size:clamp(40px,6vw,72px);font-weight:420;letter-spacing:-.01em;line-height:1.05;margin:24px 0 12px}
+.politica .meta {color:#a5a499;font-size:14px;margin:0 0 36px}
+.politica h2 {font-family:var(--serif);font-size:clamp(22px,2.4vw,28px);font-weight:500;letter-spacing:0;margin:40px 0 12px}
+.politica p,.politica li,.politica dd {color:#c6c7bb}
+.politica ul {padding-left:20px}
+.politica dl {margin:0}
+.politica dt {font-weight:600;margin-top:12px}
+.politica dd {margin:2px 0 0}
+.politica a {color:#edaa92}
+.politica .voltar {display:inline-block;margin-bottom:8px;color:#edaa92}
+.politica-page {margin:0;background:#121310}

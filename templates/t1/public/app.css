@@ -1,0 +1,52 @@
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;font:16px/1.6 var(--fonte-texto,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif);background:var(--fundo);color:var(--texto)}
+h1,h2,h3,:where(body:not(.site)) .marca{font-family:var(--fonte-titulo,inherit)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+.pular{position:absolute;left:-999px;top:0;background:var(--primaria);color:var(--primaria-texto);padding:.5rem 1rem}
+.pular:focus{left:1rem}
+/* Tema padrão (página sem design próprio). Com design (body.site), o layout é todo do design:
+   classes com o mesmo nome (topo, rodape, marca...) não herdam largura nem respiro daqui. */
+:where(body:not(.site)) .topo,:where(body:not(.site)) .rodape,:where(body:not(.site)) main{max-width:64rem;margin:0 auto;padding:1rem}
+:where(body:not(.site)) .topo{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+:where(body:not(.site)) .marca{font-weight:700;font-size:1.25rem;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem}
+.logo{display:inline-flex}.logo svg{width:2rem;height:2rem}
+:where(body:not(.site)) .topo nav{display:flex;flex-wrap:wrap;gap:1rem}
+:where(body:not(.site)) .topo nav a{min-height:44px;display:inline-flex;align-items:center;gap:.35rem}
+.a11y svg{fill:currentColor}
+:where(body:not(.site)) .destaque{padding:2rem 0}
+:where(body:not(.site)) .destaque h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:0 0 .5rem}
+:where(body:not(.site)) .subtitulo{font-size:1.15rem}
+.botao{display:inline-flex;align-items:center;min-height:44px;padding:.6rem 1.1rem;border:2px solid var(--primaria);border-radius:.5rem;background:var(--primaria);color:var(--primaria-texto);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.botao.secundario{background:transparent;color:var(--texto)}
+.botao.perigo{background:#9b1c1c;border-color:#9b1c1c;color:#fff}
+.link{background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer;color:inherit}
+:where(body:not(.site)) .servicos{list-style:none;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+:where(body:not(.site)) .servicos li{border:1px solid currentColor;border-radius:.5rem;padding:1rem}
+form{display:grid;gap:1rem;max-width:36rem}
+form.inline{display:inline}
+.campo{display:grid;gap:.25rem}
+label{font-weight:600}
+.opcional{font-weight:400}
+input,select,textarea{font:inherit;padding:.6rem;border:1px solid currentColor;border-radius:.4rem;background:#fff;color:#111;min-height:44px}
+.erro{color:#9b1c1c;font-weight:600;margin:0}
+.armadilha{position:absolute;left:-9999px}
+.finalidade{font-size:.95rem}
+.aviso-rascunho{border-left:4px solid var(--acento);padding:.5rem 1rem}
+.consentimento{max-width:64rem;margin:0 auto;padding:1rem;border:2px solid var(--texto);border-radius:.5rem}
+.consentimento form{display:flex;flex-wrap:wrap;gap:.5rem;max-width:none}
+table{border-collapse:collapse;width:100%}
+th,td{border-bottom:1px solid currentColor;padding:.5rem;text-align:left;vertical-align:top}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem}
+dt{font-weight:600}
+.painel-nav{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-bottom:1rem}
+:where(body:not(.site)) .rodape{font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* Elementos de conformidade e acessibilidade: o design próprio do site não consegue escondê-los. */
+.consentimento,.finalidade,.legal-links,.aviso-rascunho{visibility:visible!important;opacity:1!important;position:static!important;transform:none!important;clip-path:none!important;font-size:max(.875rem,1em)!important}
+.consentimento,.finalidade,.aviso-rascunho{display:block!important}
+.legal-links{display:flex!important;flex-wrap:wrap;gap:.25rem 1rem}
+.legal-links a{display:inline-flex!important;min-height:44px;align-items:center;visibility:visible!important;opacity:1!important}
+.site .pular{position:absolute}
+.site header,.site footer{display:block}

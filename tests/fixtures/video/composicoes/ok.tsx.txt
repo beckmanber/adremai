@@ -1,0 +1,4 @@
+import { Stage, KineticTitle, type VideoProps } from "./kit";
+export const Video = (props: VideoProps) => (
+  <Stage props={props}><KineticTitle text="Olá" start={0} size={100} top={500} papel="primaria" /></Stage>
+);

@@ -1,0 +1,14 @@
+LISTA DE PRÉ-LANÇAMENTO
+
+Falta um clique para entrar.
+
+Recebemos um pedido para incluir este e-mail na lista de pré-lançamento do Adremai. Para confirmar, abra o link abaixo:
+
+{{{CONFIRMAR_URL}}}
+
+O link vale por 7 dias. Se não foi você, é só ignorar: sem a confirmação, o endereço é apagado.
+
+--
+Adremai · Seu cofundador de IA · adremai.com
+Não quero receber: {{{SAIR_URL}}}
+Privacidade: https://adremai.com/privacidade

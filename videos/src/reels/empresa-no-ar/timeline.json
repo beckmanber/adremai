@@ -1,0 +1,349 @@
+{
+ "_": "Gerado por videos/scripts/reels/empresa-no-ar/montar.mjs a partir da narração (voz Marcelo Costa, eleven_v4). Tempos em segundos do vídeo final (30 fps). Não editar à mão: mude o roteiro ou o PLANO e rode de novo.",
+ "duration": 47.5,
+ "bpm": 120,
+ "clips": [
+  {
+   "id": "A",
+   "file": "rapido/p01-00.mp3",
+   "src": [
+    0,
+    1.201
+   ],
+   "at": 1.1,
+   "text": "Você conta a ideia."
+  },
+  {
+   "id": "A0",
+   "file": "rapido/p01-01.mp3",
+   "src": [
+    0,
+    5.018
+   ],
+   "at": 2.751,
+   "text": "Neste exemplo, a Nuvio: uma startup fictícia de agenda online para clínicas."
+  },
+  {
+   "id": "B",
+   "file": "rapido/p02-00.mp3",
+   "src": [
+    0,
+    2.319
+   ],
+   "at": 9.069,
+   "text": "Em vinte minutos, a empresa está de pé."
+  },
+  {
+   "id": "C",
+   "file": "rapido/p02-01.mp3",
+   "src": [
+    0,
+    2.255
+   ],
+   "at": 11.838,
+   "text": "A pesquisa de mercado, entregue."
+  },
+  {
+   "id": "D",
+   "file": "rapido/p02-02.mp3",
+   "src": [
+    0,
+    2.036
+   ],
+   "at": 14.543,
+   "text": "A marca da Nuvio, pronta."
+  },
+  {
+   "id": "E",
+   "file": "rapido/p02-03.mp3",
+   "src": [
+    0,
+    1.262
+   ],
+   "at": 17.029,
+   "text": "O site, no ar."
+  },
+  {
+   "id": "F",
+   "file": "rapido/p02-04.mp3",
+   "src": [
+    0,
+    2.073
+   ],
+   "at": 18.741,
+   "text": "E o e-mail da empresa, funcionando."
+  },
+  {
+   "id": "G",
+   "file": "rapido/p03-00.mp3",
+   "src": [
+    0,
+    3.125
+   ],
+   "at": 21.614,
+   "text": "Depois, ele vai atrás dos primeiros clientes da Nuvio."
+  },
+  {
+   "id": "H",
+   "file": "rapido/p03-01.mp3",
+   "src": [
+    0,
+    1.755
+   ],
+   "at": 25.089,
+   "text": "Trinta clínicas encontradas."
+  },
+  {
+   "id": "I",
+   "file": "rapido/p03-02.mp3",
+   "src": [
+    0,
+    2.777
+   ],
+   "at": 27.144,
+   "text": "Um e-mail para cada uma, do endereço da Nuvio."
+  },
+  {
+   "id": "J",
+   "file": "rapido/p04-00.mp3",
+   "src": [
+    0,
+    3.927
+   ],
+   "at": 30.821,
+   "text": "Amanhã cedo, ele manda o segundo e-mail para quem não respondeu."
+  },
+  {
+   "id": "K",
+   "file": "rapido/p05-00.mp3",
+   "src": [
+    0,
+    2.814
+   ],
+   "at": 35.598,
+   "text": "Você segue o seu dia. Ele segue trabalhando."
+  },
+  {
+   "id": "L",
+   "file": "rapido/p06-00.mp3",
+   "src": [
+    0,
+    2.884
+   ],
+   "at": 39.313,
+   "text": "Enquanto você vive, seu cofundador trabalha."
+  },
+  {
+   "id": "M",
+   "file": "rapido/p06-01.mp3",
+   "src": [
+    0,
+    2.036
+   ],
+   "at": 42.597,
+   "text": "Da ideia à empresa no ar."
+  }
+ ],
+ "cues": {
+  "exemplo": 2.751,
+  "exNuvio": 3.914,
+  "exAgenda": 6.241,
+  "ideia": 1.1,
+  "ideiaW": 1.973,
+  "digita": 2.401,
+  "envia": 8.069,
+  "vinte": 9.069,
+  "pe": 11.214,
+  "pesquisa": 11.838,
+  "entregue": 13.268,
+  "marca": 14.543,
+  "nuvio": 15.125,
+  "site": 17.029,
+  "noar": 17.902,
+  "email": 18.741,
+  "funcionando": 20.159,
+  "fimF": 20.814,
+  "depois": 21.614,
+  "clientes": 23.905,
+  "trinta": 25.089,
+  "encontradas": 25.961,
+  "cada": 27.144,
+  "endereco": 28.962,
+  "fimI": 29.921,
+  "amanha": 30.821,
+  "segundo": 32.312,
+  "respondeu": 33.694,
+  "dia": 35.598,
+  "ele": 37.307,
+  "trabalhando": 37.744,
+  "fecho": 39.313,
+  "trabalha": 40.767,
+  "ideiaF": 42.597,
+  "wordmark": 42.247,
+  "fim": 44.633
+ },
+ "envios": [
+  27.294,
+  27.691,
+  28.087,
+  28.484,
+  28.881,
+  29.278,
+  29.674
+ ],
+ "captions": [
+  {
+   "from": 27.144,
+   "to": 30.070999999999998,
+   "text": "Um e-mail para cada uma, do endereço da Nuvio."
+  }
+ ],
+ "sfx": [
+  {
+   "at": 2.401,
+   "file": "reels/empresa-no-ar/sfx/digitar.wav",
+   "gain": 0.16
+  },
+  {
+   "at": 8.069,
+   "file": "reels/empresa-no-ar/sfx/enviar.wav",
+   "gain": 0.22
+  },
+  {
+   "at": 8.669,
+   "file": "reels/empresa-no-ar/sfx/papel.wav",
+   "gain": 0.2
+  },
+  {
+   "at": 11.787999999999998,
+   "file": "reels/empresa-no-ar/sfx/cartao.wav",
+   "gain": 0.16
+  },
+  {
+   "at": 14.492999999999999,
+   "file": "reels/empresa-no-ar/sfx/cartao.wav",
+   "gain": 0.16
+  },
+  {
+   "at": 16.979,
+   "file": "reels/empresa-no-ar/sfx/cartao.wav",
+   "gain": 0.16
+  },
+  {
+   "at": 18.691,
+   "file": "reels/empresa-no-ar/sfx/cartao.wav",
+   "gain": 0.16
+  },
+  {
+   "at": 13.268,
+   "file": "reels/empresa-no-ar/sfx/feito.wav",
+   "gain": 0.2
+  },
+  {
+   "at": 15.425,
+   "file": "reels/empresa-no-ar/sfx/feito.wav",
+   "gain": 0.2
+  },
+  {
+   "at": 17.902,
+   "file": "reels/empresa-no-ar/sfx/feito.wav",
+   "gain": 0.2
+  },
+  {
+   "at": 20.159,
+   "file": "reels/empresa-no-ar/sfx/feito.wav",
+   "gain": 0.2
+  },
+  {
+   "at": 21.064,
+   "file": "reels/empresa-no-ar/sfx/noite.wav",
+   "gain": 0.2
+  },
+  {
+   "at": 22.164,
+   "file": "reels/empresa-no-ar/sfx/cartao.wav",
+   "gain": 0.16
+  },
+  {
+   "at": 27.294,
+   "file": "reels/empresa-no-ar/sfx/envio.wav",
+   "gain": 0.13
+  },
+  {
+   "at": 27.691,
+   "file": "reels/empresa-no-ar/sfx/envio.wav",
+   "gain": 0.15
+  },
+  {
+   "at": 28.087,
+   "file": "reels/empresa-no-ar/sfx/envio.wav",
+   "gain": 0.13
+  },
+  {
+   "at": 28.484,
+   "file": "reels/empresa-no-ar/sfx/envio.wav",
+   "gain": 0.15
+  },
+  {
+   "at": 28.881,
+   "file": "reels/empresa-no-ar/sfx/envio.wav",
+   "gain": 0.13
+  },
+  {
+   "at": 29.278,
+   "file": "reels/empresa-no-ar/sfx/envio.wav",
+   "gain": 0.15
+  },
+  {
+   "at": 29.674,
+   "file": "reels/empresa-no-ar/sfx/envio.wav",
+   "gain": 0.13
+  },
+  {
+   "at": 30.771,
+   "file": "reels/empresa-no-ar/sfx/cartao.wav",
+   "gain": 0.18
+  },
+  {
+   "at": 35.148,
+   "file": "reels/empresa-no-ar/sfx/papel.wav",
+   "gain": 0.18
+  },
+  {
+   "at": 38.863,
+   "file": "reels/empresa-no-ar/sfx/noite.wav",
+   "gain": 0.2
+  }
+ ],
+ "sections": {
+  "intro": [
+   0,
+   8.869000000000002
+  ],
+  "hit": 8.869000000000002,
+  "a": [
+   9.369000000000002,
+   21.214000000000002
+  ],
+  "b": [
+   21.214000000000002,
+   30.421000000000003
+  ],
+  "conversa": [
+   30.421000000000003,
+   35.198
+  ],
+  "cheio": [
+   35.198,
+   38.813
+  ],
+  "pausa": [
+   38.813,
+   39.313
+  ],
+  "final": [
+   39.313,
+   47.5
+  ]
+ }
+}

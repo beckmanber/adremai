@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "tokens": {
+    "cores": {
+      "fundo": "#f3f4f0",
+      "texto": "#15171a",
+      "primaria": "#b8321f",
+      "superficie": "#ffffff",
+      "suave": "#4a4f57",
+      "borda": "#d6d8d0"
+    },
+    "fonte_titulo": "Sora",
+    "fonte_texto": "IBM Plex Sans",
+    "raio_px": 4,
+    "espacamento": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      40,
+      64,
+      104
+    ]
+  },
+  "css": ".site{background:var(--cor-fundo);color:var(--cor-texto);font-family:var(--fonte-texto);font-size:17px;line-height:1.6}\n.site h1,.site h2,.site h3{font-family:var(--fonte-titulo);letter-spacing:-0.02em;line-height:1.05;margin:0}\n.topo{display:flex;align-items:center;justify-content:space-between;max-width:72rem;margin:0 auto;padding:var(--espaco-5) var(--espaco-5)}\n.topo nav{display:flex;gap:var(--espaco-5)}\n.topo a{text-decoration:none;color:var(--cor-texto)}\n.marca{display:flex;align-items:center;gap:var(--espaco-3);font-family:var(--fonte-titulo);font-weight:600}\n.heroi{max-width:72rem;margin:0 auto;padding:var(--espaco-8) var(--espaco-5) var(--espaco-7);display:grid;grid-template-columns:7fr 4fr;gap:var(--espaco-7);align-items:end}\n.heroi h1{font-size:clamp(2.6rem,7vw,5.6rem);font-weight:700}\n.heroi p{color:var(--cor-suave);font-size:1.15rem;max-width:34ch;margin:0 0 var(--espaco-5)}\n.acao{display:inline-block;background:var(--cor-primaria);color:var(--cor-superficie);padding:var(--espaco-4) var(--espaco-5);border-radius:var(--raio);text-decoration:none;font-weight:600}\n.prova{max-width:72rem;margin:0 auto var(--espaco-8);padding:0 var(--espaco-5)}\n.ata{background:var(--cor-superficie);border:1px solid var(--cor-borda);padding:var(--espaco-6)}\n.ata table{width:100%;border-collapse:collapse}\n.ata th{text-align:left;color:var(--cor-suave);font-weight:500;padding:var(--espaco-3) 0;border-bottom:1px solid var(--cor-borda)}\n.ata td{padding:var(--espaco-3) 0;border-bottom:1px solid var(--cor-borda)}\n.selo{display:inline-block;color:var(--cor-suave);font-size:0.9rem;margin-bottom:var(--espaco-4)}\n.faixa{background:var(--cor-texto);color:var(--cor-fundo)}\n.faixa .dentro{max-width:72rem;margin:0 auto;padding:var(--espaco-8) var(--espaco-5)}\n.faixa h2{font-size:clamp(2rem,4.5vw,3.4rem);max-width:18ch;margin-bottom:var(--espaco-7)}\n.problemas{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--cor-suave)}\n.problemas li{padding:var(--espaco-5) var(--espaco-5) 0 0}\n.problemas h3{font-size:1.25rem;margin-bottom:var(--espaco-3)}\n.passos{max-width:72rem;margin:0 auto;padding:var(--espaco-8) var(--espaco-5);display:grid;grid-template-columns:4fr 7fr;gap:var(--espaco-7)}\n.passos h2{font-size:clamp(1.8rem,3.6vw,2.8rem)}\n.passos ol{margin:0;padding-left:var(--espaco-5)}\n.passos li{padding-bottom:var(--espaco-5)}\n.perguntas{max-width:48rem;margin:0 auto;padding:0 var(--espaco-5) var(--espaco-8)}\n.perguntas h2{font-size:1.6rem;margin-bottom:var(--espaco-5)}\n.perguntas details{border-top:1px solid var(--cor-borda);padding:var(--espaco-4) 0}\n.perguntas summary{cursor:pointer;font-weight:600}\n.rodape{max-width:72rem;margin:0 auto;padding:var(--espaco-6) var(--espaco-5);display:flex;flex-wrap:wrap;gap:var(--espaco-5);justify-content:space-between;color:var(--cor-suave);font-size:0.95rem}\n.texto{max-width:44rem;margin:0 auto;padding:var(--espaco-7) var(--espaco-5)}\n.texto h1{font-size:2.4rem;margin-bottom:var(--espaco-5)}\n.texto h2{font-size:1.4rem;margin:var(--espaco-6) 0 var(--espaco-3)}\n.formulario{display:grid;gap:var(--espaco-4);max-width:36rem}\n.formulario input,.formulario textarea,.formulario select{border:1px solid var(--cor-borda);border-radius:var(--raio);background:var(--cor-superficie);color:var(--cor-texto)}\n.formulario button{background:var(--cor-primaria);color:var(--cor-superficie);border-radius:var(--raio);border:0}\n@media (max-width:760px){.heroi,.passos{grid-template-columns:1fr}.problemas{grid-template-columns:1fr}.topo{flex-wrap:wrap;gap:var(--espaco-3)}.topo nav{gap:var(--espaco-4);font-size:0.95rem}.ata{padding:var(--espaco-4);overflow-x:auto}.ata table{font-size:0.9rem}}\n",
+  "chrome": {
+    "header": [
+      {
+        "tag": "div",
+        "class": "topo",
+        "children": [
+          {
+            "tag": "a",
+            "class": "marca",
+            "attrs": {
+              "href": "/"
+            },
+            "children": [
+              {
+                "slot": "logo"
+              },
+              {
+                "slot": "nome"
+              }
+            ]
+          },
+          {
+            "tag": "nav",
+            "attrs": {
+              "aria-label": "Principal"
+            },
+            "children": [
+              {
+                "tag": "a",
+                "attrs": {
+                  "href": "#como-funciona"
+                },
+                "text": "Como funciona"
+              },
+              {
+                "tag": "a",
+                "attrs": {
+                  "href": "#perguntas"
+                },
+                "text": "Perguntas"
+              },
+              {
+                "tag": "a",
+                "attrs": {
+                  "href": "/contato"
+                },
+                "text": "Fale com a gente"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "footer": [
+      {
+        "tag": "div",
+        "class": "rodape",
+        "children": [
+          {
+            "tag": "p",
+            "children": [
+              {
+                "slot": "nome"
+              },
+              {
+                "tag": "span",
+                "text": " · atas de reunião para times de engenharia"
+              }
+            ]
+          },
+          {
+            "slot": "legal_links"
+          },
+          {
+            "tag": "p",
+            "children": [
+              {
+                "slot": "contato_email"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "home": [
+    {
+      "tag": "section",
+      "id": "inicio",
+      "class": "heroi",
+      "children": [
+        {
+          "tag": "h1",
+          "text": "A reunião termina. A ata já está pronta."
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "p",
+              "text": "O Quórum escuta a call de planejamento e entrega decisões, responsáveis e prazos no canal do time, antes de todo mundo voltar para o código."
+            },
+            {
+              "tag": "a",
+              "class": "acao",
+              "attrs": {
+                "href": "/contato"
+              },
+              "text": "Entrar na lista de espera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": "prova",
+      "class": "prova",
+      "attrs": {
+        "aria-label": "Exemplo de ata"
+      },
+      "children": [
+        {
+          "tag": "span",
+          "class": "selo",
+          "text": "Dados ilustrativos"
+        },
+        {
+          "tag": "div",
+          "class": "ata",
+          "children": [
+            {
+              "tag": "table",
+              "children": [
+                {
+                  "tag": "thead",
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "th",
+                          "text": "Decisão"
+                        },
+                        {
+                          "tag": "th",
+                          "text": "Responsável"
+                        },
+                        {
+                          "tag": "th",
+                          "text": "Prazo"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tbody",
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "td",
+                          "text": "Migrar a fila de e-mails"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Bia"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "sexta, 14"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "td",
+                          "text": "Congelar a API v1"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Caio"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "dia 30"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "class": "faixa",
+      "children": [
+        {
+          "tag": "div",
+          "class": "dentro",
+          "children": [
+            {
+              "tag": "h2",
+              "text": "O que se perde entre a call e o ticket."
+            },
+            {
+              "tag": "ul",
+              "class": "problemas",
+              "children": [
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "text": "Decisões sem dono"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Todo mundo concordou, ninguém anotou quem faz."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "text": "Contexto espalhado"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Metade no chat, metade na memória de quem estava."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "text": "Prazos que somem"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "O combinado de sexta vira surpresa na outra semana."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": "como-funciona",
+      "class": "passos",
+      "children": [
+        {
+          "tag": "h2",
+          "text": "Três passos, nenhum formulário."
+        },
+        {
+          "tag": "ol",
+          "children": [
+            {
+              "tag": "li",
+              "text": "Conecte o calendário do time e escolha quais reuniões o Quórum acompanha."
+            },
+            {
+              "tag": "li",
+              "text": "Na call, ele registra o que foi decidido e por quem."
+            },
+            {
+              "tag": "li",
+              "text": "Ao fim, a ata chega no canal com cada tarefa já atribuída."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": "perguntas",
+      "class": "perguntas",
+      "children": [
+        {
+          "tag": "h2",
+          "text": "Antes de entrar na lista"
+        },
+        {
+          "tag": "details",
+          "children": [
+            {
+              "tag": "summary",
+              "text": "O Quórum grava a reunião?"
+            },
+            {
+              "tag": "p",
+              "text": "Ainda estamos definindo isso com os primeiros times. Nada é gravado sem aviso a todos os participantes."
+            }
+          ]
+        },
+        {
+          "tag": "details",
+          "children": [
+            {
+              "tag": "summary",
+              "text": "Já funciona com o meu chat?"
+            },
+            {
+              "tag": "p",
+              "text": "Ainda não. A lista de espera serve para entendermos quais ferramentas priorizar."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page": {
+    "prose_class": "texto",
+    "form_class": "formulario"
+  },
+  "painel": {
+    "tema": "claro"
+  },
+  "assets": [
+    {
+      "id": "font-sora",
+      "kind": "font",
+      "file": "font-sora.b64",
+      "mediaType": "font/woff2",
+      "family": "Sora",
+      "weight": "100 900",
+      "style": "normal"
+    }
+  ],
+  "ilustrativo": [
+    "prova"
+  ]
+}

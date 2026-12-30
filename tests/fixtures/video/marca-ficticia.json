@@ -1,0 +1,23 @@
+{
+  "_": "Marca aceita de startup tech FICTÍCIA (Fluxa, monitoramento de APIs). Só para testes e demos do gerador de vídeos.",
+  "resumo": "Marca técnica e calma para uma ferramenta que avisa antes de a API cair.",
+  "conceito": "Pulso estável: um traço contínuo que só muda quando algo importa.",
+  "personalidade": ["precisa", "calma", "direta"],
+  "como_aplicar": "Fundo claro dominante, verde-petróleo nas ações, coral só para alerta.",
+  "paleta": [
+    { "nome": "Petróleo", "hex": "#0E5A5A", "papel": "primaria", "uso": "ações e títulos" },
+    { "nome": "Coral", "hex": "#E8674A", "papel": "destaque", "uso": "alertas" },
+    { "nome": "Névoa", "hex": "#F4F6F5", "papel": "fundo", "uso": "fundo" },
+    { "nome": "Grafite", "hex": "#1B2121", "papel": "texto", "uso": "texto" },
+    { "nome": "Cinza", "hex": "#5E6B6A", "papel": "texto_suave", "uso": "apoio" }
+  ],
+  "tema_escuro": { "fundo": "#0F1414", "texto": "#EEF2F1", "primaria": "#4FB3A9", "neutra": "#8A9897", "superficie": "#182020", "borda": "#2A3433" },
+  "forma": { "cantos": "suaves", "raio_px": 8, "descricao": "Cantos suaves, sem pílulas." },
+  "tipografia": { "titulos": "Space Grotesk", "texto": "IBM Plex Sans", "justificativa": "Técnica sem ser fria." },
+  "simbolo": { "svg": "<svg viewBox=\"0 0 64 64\"><path d=\"M4 32 L20 32 L26 18 L38 46 L44 32 L60 32\" fill=\"none\" stroke=\"#0E5A5A\" stroke-width=\"5\"/></svg>", "descricao": "Um pulso.", "significado": "Monitoramento contínuo." },
+  "aplicacoes": [],
+  "restricoes": [],
+  "diferenciacao": [],
+  "alertas": [],
+  "limites": ""
+}

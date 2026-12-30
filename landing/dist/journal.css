@@ -1,0 +1,193 @@
+/* Adremai Journal e páginas institucionais. Usa as variáveis e fontes de brand.css (manual da marca v1.1).
+   Noite no topo e no rodapé, Papel na leitura, Amanhecer só como acento (o ponto, réguas e foco). Sem gradiente. */
+.j{--rule:rgba(245,243,233,.21);--rule-p:rgba(18,19,16,.18);--g:6vw;--col:min(680px,100%);font-size:17px}
+.j h1,.j h2,.j h3,.j p,.j ol,.j ul{margin:0}
+.j a{color:inherit}
+.j .mono{font-size:11px;letter-spacing:.1em}
+
+/* faixa de rascunho (só na prévia) */
+.j-rascunho{position:sticky;top:0;z-index:20;background:var(--amanhecer);color:var(--noite);text-align:center;padding:8px 12px}
+
+/* topo */
+.j-top{background:var(--noite)}
+.j-top-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:88px;padding-inline:var(--g);position:relative}
+.j-top-in:after{content:"";position:absolute;inset:auto var(--g) 0;border-bottom:1px solid var(--rule)}
+.j-brand img{width:146px;height:auto}
+.j-top nav{display:flex;align-items:center;gap:clamp(16px,3vw,40px);font-size:14px}
+.j-top nav a{text-decoration:none}
+.j-top nav a:hover,.j-top nav a[aria-current]{color:var(--amanhecer)}
+.j-nav-cta{border:1px solid var(--rule);border-radius:3px;padding:9px 14px;white-space:nowrap}
+.j-nav-cta:hover{border-color:var(--amanhecer)}
+
+/* migalhas */
+.j-crumbs ol{display:flex;flex-wrap:wrap;gap:6px 0;list-style:none;padding:0;margin:0 0 clamp(28px,4vw,48px)}
+.j-crumbs li{display:flex;align-items:center;opacity:.72}
+.j-crumbs li+li:before{content:"/";margin:0 10px;opacity:.5}
+.j-crumbs a{text-decoration:none}
+.j-crumbs a:hover{color:var(--amanhecer);opacity:1}
+.j-crumbs [aria-current]{opacity:1;max-width:40ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* cabeçalho do índice: noite */
+.j-mast{padding:clamp(48px,7vw,104px) var(--g) clamp(40px,5vw,72px);border-bottom:1px solid var(--rule)}
+.j-kicker{display:flex;align-items:center;gap:12px;color:var(--amanhecer);margin-bottom:clamp(20px,2.4vw,32px)}
+.j-kicker:before{content:"";width:38px;height:1px;background:currentColor}
+.j-kicker a{text-decoration:none}
+.j-mast h1{font:400 clamp(44px,7.4vw,124px)/1 var(--serif);letter-spacing:-.06em;max-width:14ch}
+.j-mast h1 em{display:block;font-style:normal;color:var(--amanhecer);font-weight:380;letter-spacing:-.05em}
+.j-mast .j-dek{max-width:56ch;margin-top:clamp(20px,2.4vw,32px);color:rgba(245,243,233,.79);font-size:clamp(16px,1.3vw,20px);line-height:1.55}
+.j-cats{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:clamp(32px,4vw,56px);padding-top:18px;border-top:1px solid var(--rule)}
+.j-cats a{text-decoration:none;opacity:.72}
+.j-cats a:hover,.j-cats a[aria-current]{opacity:1;color:var(--amanhecer)}
+
+/* lista de artigos: grade suíça, uma régua por linha */
+.j-lista{background:var(--papel);color:var(--ink-on-papel);padding:clamp(24px,4vw,56px) var(--g) clamp(64px,8vw,120px)}
+.j-list{list-style:none;padding:0;margin:0}
+.j-row{display:grid;grid-template-columns:64px minmax(0,1fr) 180px;gap:clamp(16px,3vw,48px);align-items:start;padding:clamp(24px,3vw,40px) 0;border-top:1px solid var(--rule-p)}
+.j-row:last-child{border-bottom:1px solid var(--rule-p)}
+.j-row-n{padding-top:6px;color:var(--muted-on-papel)}
+.j-row-cat{color:var(--muted-on-papel);margin-bottom:10px}
+.j-tag{color:var(--ink-on-papel);border:1px solid currentColor;border-radius:2px;padding:1px 6px}
+.j-row h3{font:400 clamp(24px,2.6vw,40px)/1.1 var(--serif);letter-spacing:-.035em;margin-bottom:12px;max-width:26ch}
+.j-row h3 a{text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:5px;transition:text-decoration-color .3s}
+.j-row h3 a:hover{text-decoration-color:currentColor}
+.j-row h3 a:after{content:"";position:absolute;inset:0}
+.j-row{position:relative}
+.j-row-main p:last-child{max-width:60ch;color:var(--muted-on-papel)}
+.j-row-meta{display:flex;flex-direction:column;gap:6px;text-align:right;padding-top:6px;color:var(--muted-on-papel)}
+
+/* artigo: papel */
+.j-artigo main,.j-pagina main{background:var(--papel);color:var(--ink-on-papel)}
+.j-art{padding:clamp(40px,6vw,96px) var(--g) clamp(48px,6vw,96px)}
+.j-art-head{max-width:1100px;margin-bottom:clamp(40px,5vw,72px)}
+.j-art .j-kicker{color:var(--ink-on-papel)}
+.j-art .j-kicker:before{background:var(--amanhecer);height:2px}
+.j-art h1{font:400 clamp(40px,5.6vw,92px)/1.02 var(--serif);letter-spacing:-.055em;max-width:18ch;text-wrap:balance}
+.j-art h1 em{font-style:italic;font-weight:380}
+.j-art .j-dek{max-width:52ch;margin-top:clamp(20px,2.4vw,32px);font-size:clamp(18px,1.6vw,24px);line-height:1.45;color:var(--muted-on-papel)}
+.j-byline{display:flex;flex-wrap:wrap;gap:8px 0;margin-top:clamp(24px,3vw,40px);padding-top:16px;border-top:1px solid var(--rule-p);color:var(--muted-on-papel)}
+.j-byline span+span:before{content:"·";margin:0 12px}
+.j-art-grid{display:grid;grid-template-columns:minmax(180px,240px) minmax(0,680px);gap:clamp(32px,6vw,96px);align-items:start}
+.j-art-grid>.j-prose:only-child{grid-column:2}
+.j-toc{position:sticky;top:32px;border-top:2px solid var(--ink-on-papel);padding-top:14px}
+.j-toc p{margin-bottom:12px}
+.j-toc ol{list-style:none;padding:0;counter-reset:t}
+.j-toc li{counter-increment:t;font-size:14px;line-height:1.35;padding:8px 0;border-bottom:1px solid var(--rule-p)}
+.j-toc li:before{content:counter(t,decimal-leading-zero);font:500 10px var(--mono);margin-right:10px;color:var(--muted-on-papel)}
+.j-toc a{text-decoration:none}
+.j-toc a:hover{text-decoration:underline}
+
+/* texto corrido */
+.j-prose{font-size:clamp(17px,1.25vw,19px);line-height:1.7;max-width:var(--col)}
+.j-prose>*+*{margin-top:1.1em}
+.j-prose h2{font:400 clamp(28px,2.6vw,40px)/1.12 var(--serif);letter-spacing:-.035em;margin-top:2.2em;padding-top:.7em;border-top:1px solid var(--rule-p);scroll-margin-top:24px}
+.j-prose h3{font:600 clamp(19px,1.5vw,22px)/1.3 var(--sans);letter-spacing:-.02em;margin-top:1.8em;scroll-margin-top:24px}
+.j-prose h2+*,.j-prose h3+*{margin-top:.7em}
+.j-prose a{color:var(--ink-on-papel);text-decoration:underline;text-decoration-color:var(--muted-on-papel);text-decoration-thickness:1px;text-underline-offset:3px}
+.j-prose a:hover{text-decoration-color:var(--ink-on-papel)}
+.j-prose strong{font-weight:600}
+.j-prose ul,.j-prose ol{padding-left:1.3em}
+.j-prose li+li{margin-top:.45em}
+.j-prose ul li::marker{color:var(--muted-on-papel)}
+.j-prose ol li::marker{font:500 .8em var(--mono);color:var(--muted-on-papel)}
+.j-prose blockquote{margin:1.8em 0;padding-left:clamp(18px,2vw,28px);border-left:2px solid var(--ink-on-papel);font:italic 380 clamp(21px,1.8vw,27px)/1.4 var(--serif);letter-spacing:-.01em}
+.j-prose code{font:500 .86em var(--mono);background:rgba(18,19,16,.06);padding:.1em .35em;border-radius:2px}
+.j-prose hr{border:0;border-top:1px solid var(--rule-p);margin:2.4em 0}
+.j-prose .nota{background:var(--noite);color:var(--papel);padding:clamp(20px,2.4vw,32px);border-radius:3px;font-size:.94em}
+.j-prose .nota>*+*{margin-top:.8em}
+.j-prose .nota a{color:var(--papel)}
+.j-prose .nota-titulo{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--amanhecer)}
+.j-prose .tabela{overflow-x:auto;margin-block:1.6em}
+.j-prose table{width:100%;border-collapse:collapse;font-size:.88em;line-height:1.45}
+.j-prose th,.j-prose td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--rule-p)}
+.j-prose thead th{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;border-bottom:2px solid var(--ink-on-papel)}
+.j-prose tbody th{font-weight:600}
+.j-como{margin-top:3em !important;padding-top:16px;border-top:1px solid var(--rule-p);color:var(--muted-on-papel);text-transform:none;letter-spacing:.02em;line-height:1.6;font-size:12px}
+.j-share{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:20px !important;font-size:14px}
+.j-share .mono{color:var(--muted-on-papel)}
+.j-share a{text-decoration:none;border-bottom:1px solid var(--rule-p)}
+.j-share a:hover{border-color:var(--ink-on-papel)}
+
+/* chamada no fim: noite com o ponto */
+.j-cta{position:relative;overflow:hidden;background:var(--noite);color:var(--papel);padding:clamp(56px,8vw,120px) var(--g);text-align:center}
+.j-cta-ponto{display:block;width:clamp(72px,8vw,112px);aspect-ratio:2/1;margin:0 auto 28px;background:var(--amanhecer);border-radius:999px 999px 0 0;box-shadow:0 1px 0 0 var(--papel)}
+.j-cta .mono{color:var(--amanhecer)}
+.j-cta h2{font:400 clamp(36px,5vw,76px)/1.04 var(--serif);letter-spacing:-.055em;margin:18px auto 18px;max-width:18ch}
+.j-cta p:not(.mono){max-width:48ch;margin:0 auto 32px;color:rgba(245,243,233,.79)}
+.j-btn{display:inline-flex;align-items:center;gap:24px;background:var(--papel);color:var(--noite) !important;border-radius:3px;padding:15px 20px;font:600 15px var(--sans);text-decoration:none;transition:background .25s}
+.j-btn span{font-size:22px;line-height:1}
+.j-btn:hover{background:var(--amanhecer)}
+
+/* relacionados */
+.j-rel{background:var(--papel);color:var(--ink-on-papel);padding:clamp(48px,6vw,96px) var(--g)}
+.j-rel h2{margin-bottom:24px;color:var(--muted-on-papel)}
+
+/* rodapé */
+.j-foot{background:var(--noite)}
+.j-foot-in{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding:48px var(--g);border-top:1px solid var(--rule)}
+.j-foot-in p{font-size:14px;margin-top:12px}
+.j-foot nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px 24px}
+.j-foot nav a{text-decoration:none}
+.j-foot nav a:hover{color:var(--amanhecer)}
+
+@media(max-width:1000px){
+ .j-art-grid{display:block}
+ .j-toc{position:static;margin-bottom:40px}
+ .j-row{grid-template-columns:40px minmax(0,1fr)}
+ .j-row-meta{grid-column:2;flex-direction:row;gap:16px;text-align:left;padding-top:0}
+}
+@media(max-width:640px){
+ .j-top-in{height:70px}
+ .j-brand img{width:110px}
+ .j-top nav{gap:14px;font-size:13px}
+ .j-brand img{width:96px}
+ .j-nav-cta{padding:7px 10px}
+ .j-row{grid-template-columns:1fr}
+ .j-row-n{display:none}
+ .j-row-meta{grid-column:1}
+ .j-byline{flex-direction:column}
+ .j-byline span+span:before{content:none}
+ .j-foot-in{flex-direction:column}
+ .j-foot nav{justify-content:flex-start}
+ .j-crumbs li[aria-current]{display:none}
+ .j-crumbs li:nth-last-child(2) a{opacity:1}
+}
+@media(prefers-reduced-motion:reduce){.j-row h3 a,.j-btn{transition:none}}
+
+/* ---- personalidade editorial: numeração, destaque, abertura, seções numeradas e o Ponto como fim ---- */
+.j-kicker span{color:inherit;opacity:.72;margin-right:14px}
+.j-kicker span+a:before{content:"·";margin-right:14px;opacity:.5}
+.j-edicao{margin-top:18px;opacity:.6}
+.j-destaque{display:grid;grid-template-columns:minmax(120px,22%) minmax(0,1fr);gap:clamp(24px,4vw,64px);background:var(--papel);color:var(--ink-on-papel);padding:clamp(48px,6vw,96px) var(--g) clamp(40px,5vw,72px);border-bottom:1px solid var(--rule-p);position:relative}
+.j-destaque-n{font:400 clamp(64px,9vw,160px)/.85 var(--serif)!important;letter-spacing:-.06em!important;text-transform:none!important;color:var(--ink-on-papel)}
+.j-destaque h2{font:400 clamp(36px,4.6vw,76px)/1.02 var(--serif);letter-spacing:-.05em;max-width:18ch;margin:6px 0 20px;text-wrap:balance}
+.j-destaque h2 a{text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:8px;transition:text-decoration-color .3s}
+.j-destaque h2 a:hover{text-decoration-color:currentColor}
+.j-destaque h2 a:after{content:"";position:absolute;inset:0}
+.j-destaque-dek{max-width:52ch;font-size:clamp(17px,1.4vw,21px);line-height:1.5;color:var(--muted-on-papel);margin-bottom:24px}
+.j-destaque .j-row-meta{flex-direction:row;gap:18px;text-align:left}
+.j-lista-tit{color:var(--muted-on-papel);padding:clamp(24px,3vw,40px) 0 18px}
+.j-row-n{white-space:nowrap}
+
+/* abertura do texto em Fraunces */
+.j-artigo .j-prose>p:first-child{font:400 clamp(21px,1.75vw,27px)/1.45 var(--serif);letter-spacing:-.015em}
+/* seções numeradas, como na landing (01 ——) */
+.j-artigo .j-prose{counter-reset:secao}
+.j-artigo .j-prose h2:not(#fontes){counter-increment:secao}
+.j-artigo .j-prose h2:not(#fontes):before{content:counter(secao,decimal-leading-zero);display:block;font:500 12px/1 var(--mono);letter-spacing:.08em;color:var(--muted-on-papel);margin-bottom:18px}
+/* Fontes: aparato, não texto */
+.j-prose h2#fontes{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted-on-papel);border-top:0;margin-top:1.6em;padding-top:0}
+.j-prose h2#fontes+ul{font-size:14px;line-height:1.55;color:var(--muted-on-papel);padding-left:1.1em}
+/* o Ponto como marca de fim */
+.j-fim{display:flex;justify-content:center;margin:3em 0 2.4em!important}
+.j-fim span{display:block;width:34px;height:17px;background:var(--amanhecer);border-radius:34px 34px 0 0;box-shadow:0 1px 0 0 var(--ink-on-papel)}
+@media(max-width:640px){.j-destaque{grid-template-columns:1fr;gap:8px}.j-destaque-n{font-size:72px!important}}
+@media(prefers-reduced-motion:reduce){.j-destaque h2 a{transition:none}}
+@media print{.j-top,.j-foot,.j-cta,.j-share,.j-toc,.j-rel{display:none}.j-artigo main{background:#fff}}
+.j-mast .j-edicao{margin-top:28px}
+.j-artigo .j-prose>p:first-child{margin-bottom:1.3em}
+/* espaço entre blocos do texto corrido: precisa vencer o reset `.j p{margin:0}` */
+.j .j-prose>*+*{margin-top:1.1em}
+.j .j-prose h2{margin-top:2.2em}
+.j .j-prose h3{margin-top:1.8em}
+.j .j-prose h2+*,.j .j-prose h3+*{margin-top:.7em}
+.j .j-prose h2#fontes{margin-top:1.6em}

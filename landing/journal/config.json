@@ -1,0 +1,78 @@
+{
+  "origem": "https://adremai.com",
+  "nome": "Adremai Journal",
+  "descricao": "Ensaios e guias práticos para tirar uma empresa do papel: validação, lançamento, marca, primeiros clientes e como construir com inteligência artificial.",
+  "categorias": [
+    {
+      "slug": "comecar",
+      "nome": "Começar",
+      "descricao": "Da ideia ao primeiro passo concreto: como começar uma empresa, sozinho ou não."
+    },
+    {
+      "slug": "validar",
+      "nome": "Validar",
+      "descricao": "Como descobrir se uma ideia merece tempo e dinheiro antes de gastar os dois."
+    },
+    {
+      "slug": "lancar",
+      "nome": "Lançar",
+      "descricao": "MVP, site, marca e o que precisa estar no ar no primeiro dia."
+    },
+    {
+      "slug": "crescer",
+      "nome": "Crescer",
+      "descricao": "Primeiros clientes, prospecção e as rotinas que fazem a empresa andar."
+    },
+    {
+      "slug": "ia",
+      "nome": "IA e trabalho",
+      "descricao": "O que a inteligência artificial já faz por uma empresa nova, e o que ainda não faz."
+    },
+    {
+      "slug": "bastidores",
+      "nome": "Bastidores",
+      "descricao": "Como o Adremai está sendo construído: decisões, erros e o que aprendemos."
+    }
+  ],
+  "autores": [
+    {
+      "slug": "redacao",
+      "nome": "Redação do Adremai",
+      "tipo": "Organization",
+      "bio": "Textos escritos pela equipe do Adremai, com apoio de inteligência artificial, e revisados por uma pessoa antes de publicar.",
+      "url": "https://adremai.com/sobre"
+    }
+  ],
+  "revisores": [
+    {
+      "slug": "bernardo",
+      "nome": "Bernardo Beckman",
+      "papel": "Fundador do Adremai",
+      "aprovacoes": [
+        {
+          "data": "2026-12-14",
+          "escopo": "dez primeiros artigos e design do Journal"
+        }
+      ]
+    }
+  ],
+  "paginas_estaticas": [
+    {
+      "caminho": "/",
+      "atualizado_em": "2026-12-06"
+    },
+    {
+      "caminho": "/sobre",
+      "atualizado_em": "2026-12-14"
+    },
+    {
+      "caminho": "/inscricao",
+      "atualizado_em": "2026-12-06"
+    },
+    {
+      "caminho": "/privacidade",
+      "atualizado_em": "2026-11-18"
+    }
+  ],
+  "categoria_minimo_para_indexar": 3
+}

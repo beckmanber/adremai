@@ -1,0 +1,355 @@
+{
+ "_": "Gerado por videos/scripts/teste-editorial-cinetico/montar.mjs a partir da narração (voz Marcelo Costa, eleven_v4). Tempos em segundos do vídeo final (30 fps). Não editar à mão: mude o roteiro ou o PLANO e rode de novo.",
+ "duration": 58,
+ "bpm": 120,
+ "clips": [
+  {
+   "id": "A",
+   "file": "rapido/p01-00.mp3",
+   "src": [
+    0,
+    1.786
+   ],
+   "at": 0.5,
+   "text": "Mais um chat de IA?"
+  },
+  {
+   "id": "B",
+   "file": "rapido/p01-01.mp3",
+   "src": [
+    0,
+    0.479
+   ],
+   "at": 3,
+   "text": "Não."
+  },
+  {
+   "id": "C",
+   "file": "rapido/p02-00.mp3",
+   "src": [
+    0,
+    2.516
+   ],
+   "at": 3.929,
+   "text": "O Adremai é seu cofundador de IA."
+  },
+  {
+   "id": "D",
+   "file": "rapido/p02-01.mp3",
+   "src": [
+    0,
+    1.193
+   ],
+   "at": 6.746,
+   "text": "Você conta a ideia."
+  },
+  {
+   "id": "E",
+   "file": "rapido/p02-02.mp3",
+   "src": [
+    0,
+    3.485
+   ],
+   "at": 8.189,
+   "text": "Ele pesquisa, cria, publica e opera a empresa."
+  },
+  {
+   "id": "G",
+   "file": "rapido/p03-00.mp3",
+   "src": [
+    0,
+    2.07
+   ],
+   "at": 13.124,
+   "text": "Um chat responde e esquece."
+  },
+  {
+   "id": "I",
+   "file": "rapido/p03-01.mp3",
+   "src": [
+    0,
+    4.388
+   ],
+   "at": 15.544,
+   "text": "Seu cofundador guarda o contexto do negócio e entrega o próximo passo."
+  },
+  {
+   "id": "J",
+   "file": "rapido/p04-00.mp3",
+   "src": [
+    0,
+    3.127
+   ],
+   "at": 20.632,
+   "text": "Um exemplo: a Nuvio, uma startup fictícia."
+  },
+  {
+   "id": "K",
+   "file": "rapido/p04-01.mp3",
+   "src": [
+    0,
+    2.255
+   ],
+   "at": 24.11,
+   "text": "Quero criar uma agenda para clínicas."
+  },
+  {
+   "id": "L",
+   "file": "rapido/p04-02.mp3",
+   "src": [
+    0,
+    1.197
+   ],
+   "at": 26.764,
+   "text": "Pesquisei o mercado."
+  },
+  {
+   "id": "M",
+   "file": "rapido/p04-03.mp3",
+   "src": [
+    0,
+    2.618
+   ],
+   "at": 28.082,
+   "text": "A oferta está pronta, com as fontes."
+  },
+  {
+   "id": "P",
+   "file": "rapido/p04-04.mp3",
+   "src": [
+    0,
+    3.567
+   ],
+   "at": 32.1,
+   "text": "Nome, identidade, site e e-mail já estão no ar."
+  },
+  {
+   "id": "Q",
+   "file": "rapido/p05-00.mp3",
+   "src": [
+    0,
+    1.42
+   ],
+   "at": 36.217,
+   "text": "E ele continua trabalhando:"
+  },
+  {
+   "id": "R",
+   "file": "rapido/p05-01.mp3",
+   "src": [
+    0.023,
+    6.255
+   ],
+   "at": 37.787,
+   "text": "prospecção fria por e-mail, tweets sobre a empresa, anúncios na Meta e tarefas no Turno da noite."
+  },
+  {
+   "id": "S",
+   "file": "rapido/p06-00.mp3",
+   "src": [
+    0,
+    1.296
+   ],
+   "at": 44.568,
+   "text": "Você escolhe o ritmo."
+  },
+  {
+   "id": "T",
+   "file": "rapido/p06-01.mp3",
+   "src": [
+    0,
+    1.54
+   ],
+   "at": 46.063,
+   "text": "Ligue o que fizer sentido."
+  },
+  {
+   "id": "U",
+   "file": "rapido/p06-02.mp3",
+   "src": [
+    0,
+    1.11
+   ],
+   "at": 47.753,
+   "text": "Ele cuida do resto."
+  },
+  {
+   "id": "V",
+   "file": "rapido/p07-00.mp3",
+   "src": [
+    0,
+    2.811
+   ],
+   "at": 49.463,
+   "text": "Enquanto você vive, seu cofundador trabalha."
+  },
+  {
+   "id": "X",
+   "file": "rapido/p07-01.mp3",
+   "src": [
+    0,
+    2.036
+   ],
+   "at": 52.674,
+   "text": "Da ideia à empresa no ar."
+  }
+ ],
+ "cues": {
+  "typeStart": 1.009,
+  "typeEnd": 2.186,
+  "nao": 3,
+  "kicker": 3.929,
+  "seu": 4.802,
+  "deIA": 5.82,
+  "voce": 6.746,
+  "ele": 8.189,
+  "pesquisa": 8.516,
+  "cria": 9.425,
+  "publica": 10.08,
+  "opera": 10.662,
+  "empresa": 11.098,
+  "diferenca": 12.124,
+  "chat": 13.124,
+  "esquece": 14.615,
+  "cofundador": 15.544,
+  "contexto": 17.072,
+  "negocio": 17.762,
+  "entrega": 19.035,
+  "nuvio": 20.632,
+  "msg1": 24.11,
+  "msg2a": 26.764,
+  "msg2b": 28.082,
+  "fontes": 29.464,
+  "msg3a": 31,
+  "msg3b": 31.45,
+  "msg4": 32.1,
+  "nome": 32.1,
+  "identidade": 32.827,
+  "site": 33.845,
+  "email": 34.245,
+  "noar": 35.3,
+  "continua": 36.217,
+  "it1": 37.787,
+  "it2": 39.581,
+  "it3": 41.036,
+  "it4": 42.236,
+  "ritmo": 44.568,
+  "ligue": 46.063,
+  "cuida": 47.753,
+  "fecho": 49.463,
+  "trabalha": 50.845,
+  "ideia": 52.674,
+  "wordmark": 52.324,
+  "fim": 54.71
+ },
+ "captions": [
+  {
+   "from": 15.544,
+   "to": 20.081999999999997,
+   "text": "Seu cofundador guarda o contexto do negócio e entrega o próximo passo."
+  },
+  {
+   "from": 20.632,
+   "to": 23.860000000000003,
+   "text": "Um exemplo: a Nuvio, uma startup fictícia."
+  },
+  {
+   "from": 46.063,
+   "to": 47.703,
+   "text": "Ligue o que fizer sentido."
+  },
+  {
+   "from": 47.753,
+   "to": 49.063,
+   "text": "Ele cuida do resto."
+  }
+ ],
+ "sfx": [
+  {
+   "at": 3,
+   "file": "stamp.wav",
+   "gain": 0.32
+  },
+  {
+   "at": 17.072,
+   "file": "tick.wav",
+   "gain": 0.28
+  },
+  {
+   "at": 19.035,
+   "file": "tick.wav",
+   "gain": 0.34
+  },
+  {
+   "at": 24.11,
+   "file": "send.wav",
+   "gain": 0.22
+  },
+  {
+   "at": 26.764,
+   "file": "receive.wav",
+   "gain": 0.22
+  },
+  {
+   "at": 31,
+   "file": "send.wav",
+   "gain": 0.18
+  },
+  {
+   "at": 32.1,
+   "file": "receive.wav",
+   "gain": 0.22
+  },
+  {
+   "at": 35.3,
+   "file": "ding.wav",
+   "gain": 0.2
+  },
+  {
+   "at": 46.393,
+   "file": "click.wav",
+   "gain": 0.3
+  },
+  {
+   "at": 46.793,
+   "file": "click.wav",
+   "gain": 0.3
+  },
+  {
+   "at": 47.193000000000005,
+   "file": "click.wav",
+   "gain": 0.3
+  }
+ ],
+ "sections": {
+  "intro": [
+   0,
+   3
+  ],
+  "hit": 3,
+  "a": [
+   3.5,
+   11.924000000000001
+  ],
+  "b": [
+   11.924000000000001,
+   20.232000000000003
+  ],
+  "conversa": [
+   20.232000000000003,
+   35.917
+  ],
+  "cheio": [
+   35.917,
+   48.963
+  ],
+  "pausa": [
+   48.963,
+   49.463
+  ],
+  "final": [
+   49.463,
+   58
+  ]
+ }
+}

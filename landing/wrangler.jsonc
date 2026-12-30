@@ -1,0 +1,37 @@
+// Landing pública de adremai.com (pré-lançamento). Worker na frente (redirect www, /api/*, /confirmar, /sair) e arquivos de dist/.
+// Local: npx wrangler@4 dev (nesta pasta) (D1 simulado em .wrangler/, nada sai do computador).
+// Deploy: npx wrangler@4 deploy (a partir desta pasta), só com autorização do fundador.
+// Banco D1 remoto: adremai-lista (criado em 18/11/2026). Migrações: wrangler d1 migrations apply adremai-lista --remote.
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "adremai-landing",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "LISTA",
+      "database_name": "adremai-lista",
+      "database_id": "YOUR_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "ratelimits": [
+    { "name": "LISTA_RATE", "namespace_id": "1801", "simple": { "limit": 5, "period": 60 } }
+  ],
+  // Limpeza diária dos pendentes não confirmados (07:17 UTC).
+  "triggers": { "crons": ["17 7 * * *"] },
+  // Segredos (wrangler secret put): TURNSTILE_SECRET, LISTA_SEGREDO, RESEND_API_KEY.
+  "routes": [
+    { "pattern": "adremai.com", "custom_domain": true },
+    { "pattern": "www.adremai.com", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false
+}

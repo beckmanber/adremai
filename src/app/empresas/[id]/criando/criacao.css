@@ -1,0 +1,46 @@
+/* Tela de criação (referência: Tela de Criaçao/adremai-tela-de-criacao.zip). Tudo restrito a .criacao. */
+.criacao{color-scheme:dark;isolation:isolate;min-height:100svh;display:flex;flex-direction:column;position:relative;background:#121310;color:#f5f3e9;font:16px 'Instrument Sans',Arial,sans-serif}
+.criacao *{box-sizing:border-box}
+.criacao .bg{position:absolute;inset:0;overflow:hidden;z-index:-1}
+.criacao .bg canvas{width:100%;height:100%;display:block}
+.criacao .bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#1b1513bd,transparent 68%),linear-gradient(165deg,#110e0c9e,transparent 47%,#120f0db3)}
+.criacao header,.criacao footer{display:flex;align-items:center;justify-content:space-between;margin:0 clamp(20px,4vw,70px);min-height:80px;gap:16px}
+.criacao header{border-bottom:1px solid #e9c0a928}
+.criacao header img{width:114px;height:auto}
+.criacao header small,.criacao .label,.criacao footer,.criacao .console,.criacao .eta{font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+.criacao .dot{display:inline-block;width:6px;height:6px;background:#eda17d;border-radius:50%;margin-right:8px}
+.criacao .label,.criacao header small,.criacao .bottom{font-family:'IBM Plex Mono',ui-monospace,monospace;text-transform:uppercase;letter-spacing:.14em}
+.criacao .label{color:#edb092}
+.criacao main{flex:1;width:min(550px,calc(100% - 36px));margin:auto;padding:clamp(32px,6vh,72px) 0;text-align:center}
+.criacao h1{font:450 clamp(49px,5.4vw,78px)/1.02 'Fraunces',Georgia,serif;letter-spacing:-.01em;margin:17px 0 25px;text-wrap:balance}
+.criacao h1 em{color:#edaa92;font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400}
+.criacao .console{text-align:left;background:#191715f7;border:1px solid #896d5d;border-radius:10px;overflow:hidden;box-shadow:0 18px 50px #0a07063d}
+.criacao .bar,.criacao .bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 19px}
+.criacao .bar{background:#29231f;border-bottom:1px solid #4d3e34;color:#e7d6c9;font-size:12px}
+.criacao .bar b{color:#eaa384;font-weight:400;margin-right:9px}
+.criacao .dots{color:#937562;letter-spacing:3px}
+.criacao .log{min-height:156px;padding:17px 19px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;font-size:13px}
+.criacao .row{display:grid;grid-template-columns:18px 1fr;gap:7px;color:#c1b6ab}
+.criacao .row i{font-style:normal;color:#ac9c87}
+.criacao .active,.criacao .active i{color:#f4b196}
+.criacao .active span:after{content:"";background:currentColor;width:6px;height:12px;display:inline-block;margin-left:5px;vertical-align:-1px;animation:criacao-blink 1.3s step-end infinite}
+@keyframes criacao-blink{50%{opacity:0}}
+.criacao .bottom{border-top:1px solid #3e352e;color:#d3b49f;font-size:10px;letter-spacing:.08em}
+.criacao .bars{display:flex;gap:4px}
+.criacao .bars i{width:15px;height:3px;background:#50433a}
+.criacao .bars i.on{background:#d97757}
+.criacao .coffee{margin:20px 0 0;width:max-content;max-width:calc(100vw - 36px);position:relative;left:50%;transform:translateX(-50%);font-size:clamp(14px,1.45vw,16px);line-height:1.45}
+.criacao .eta{margin:9px 0 0;color:#dfcabb}
+.criacao .eta svg{display:inline;vertical-align:-3px;margin-right:5px}
+.criacao .action{margin:24px 0 0;font-size:16px}
+.criacao .stop{margin:20px auto 0;font-size:15px;line-height:1.45;display:grid;justify-items:center;gap:12px}
+.criacao .stop p{margin:0}
+.criacao .stop button{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #d97757;background:#d97757;color:#1b1513;font:600 14px 'Instrument Sans',Arial,sans-serif;cursor:pointer}
+.criacao .stop button:disabled{opacity:.6;cursor:default}
+.criacao .stop .error{color:#ffb4a0;font-size:13px}
+.criacao footer{min-height:58px;border-top:1px solid #e9c0a928;color:#d0b9aa;font-size:10px}
+.criacao footer span:last-child{margin-left:auto;letter-spacing:.1em}
+.criacao a{color:#ffc6a9}
+.criacao a:focus-visible,.criacao button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:500px){.criacao header{min-height:64px}.criacao footer{min-height:48px}.criacao .log{font-size:12px}.criacao .bar,.criacao .bottom,.criacao .log{padding-left:15px;padding-right:15px}.criacao header small{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.criacao .active span:after{animation:none}}

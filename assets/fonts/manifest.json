@@ -1,0 +1,300 @@
+{
+  "source": "Fontsource 5.3.0 (cdn.jsdelivr.net)",
+  "retrievedAt": "2026-11-02T15:48:19.101Z",
+  "families": {
+    "Inter": {
+      "dir": "inter",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+          "bytes": 48256
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/inter@5.3.0"
+    },
+    "Manrope": {
+      "dir": "manrope",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972",
+          "bytes": 24836
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/manrope@5.3.0"
+    },
+    "Space Grotesk": {
+      "dir": "space-grotesk",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+          "bytes": 22288
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/space-grotesk@5.3.0"
+    },
+    "IBM Plex Sans": {
+      "dir": "ibm-plex-sans",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "e2291e842cf5af167122a22881a740c7f2dda7716f1e8cd76680264f4a859470",
+          "bytes": 45712
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/ibm-plex-sans@5.3.0"
+    },
+    "DM Sans": {
+      "dir": "dm-sans",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
+          "bytes": 36932
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/dm-sans@5.3.0"
+    },
+    "Sora": {
+      "dir": "sora",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "fa26406eeda9a3c6ec3d9ea8813c3045d6dc755e30c716d5c094e8ef43be5a7f",
+          "bytes": 33652
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/sora@5.3.0"
+    },
+    "Outfit": {
+      "dir": "outfit",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "6c18d579fd87c3776be068b762cbc83fde3acb543d49eabd3ade842eb987e887",
+          "bytes": 32292
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/outfit@5.3.0"
+    },
+    "Plus Jakarta Sans": {
+      "dir": "plus-jakarta-sans",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "153fc85b70298beeb1d61a5f723331649e7f23bb77302a66e61cb3e2fbdb5e79",
+          "bytes": 27348
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/plus-jakarta-sans@5.3.0"
+    },
+    "Work Sans": {
+      "dir": "work-sans",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "1dd49afc07fb2231b2ff686cbf007725fb2742271bb1f28ebd98f22a0d817343",
+          "bytes": 50316
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/work-sans@5.3.0"
+    },
+    "Figtree": {
+      "dir": "figtree",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+          "bytes": 20156
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/figtree@5.3.0"
+    },
+    "Archivo": {
+      "dir": "archivo",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "8f704806dbedeaaeca334b11ec348bc3ac3a439d6431544b3afb54f534ee4967",
+          "bytes": 34928
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/archivo@5.3.0"
+    },
+    "Rubik": {
+      "dir": "rubik",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "691cd1d9b4c0cdf31a1dcf04259c86f92c85e69f6622abab7964d81e36890691",
+          "bytes": 35348
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/rubik@5.3.0"
+    },
+    "IBM Plex Serif": {
+      "dir": "ibm-plex-serif",
+      "files": [
+        {
+          "file": "latin-400-normal.woff2",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "cb2c5eee2c0a43ff30d2365407c7bc8b20e3bd90720a4a64102ba0b328022a02",
+          "bytes": 19580
+        },
+        {
+          "file": "latin-700-normal.woff2",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "886ea167faf6610c3448a7dd058dbe7c7438f710229c9ff52343ef006960939c",
+          "bytes": 19904
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource/ibm-plex-serif@5.3.0"
+    },
+    "Source Serif 4": {
+      "dir": "source-serif-4",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "c1df4596be5029233ed2afbb8b2f6ea20784b3fb1aa5d6b5c6519ccd85eb3dfb",
+          "bytes": 50824
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/source-serif-4@5.3.0"
+    },
+    "Fraunces": {
+      "dir": "fraunces",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "7f9d191d999336d3b9790afa72e1358e50a13b06d4f289341e92a311967a80f9",
+          "bytes": 36620
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/fraunces@5.3.0"
+    },
+    "Lora": {
+      "dir": "lora",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "ddb8c66035104e233fc024669183aad3738b6daa16deee2ebb1241bd0f98ace1",
+          "bytes": 37788
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/lora@5.3.0"
+    },
+    "DM Serif Display": {
+      "dir": "dm-serif-display",
+      "files": [
+        {
+          "file": "latin-400-normal.woff2",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "fdf61e20fd2c0108e0ea28da4daca0035205b4b7fc031a3974b865b704de160a",
+          "bytes": 24744
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource/dm-serif-display@5.3.0"
+    },
+    "Playfair Display": {
+      "dir": "playfair-display",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2",
+          "bytes": 38404
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/playfair-display@5.3.0"
+    },
+    "JetBrains Mono": {
+      "dir": "jetbrains-mono",
+      "files": [
+        {
+          "file": "latin-wght-normal.woff2",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e",
+          "bytes": 40404
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource-variable/jetbrains-mono@5.3.0"
+    },
+    "IBM Plex Mono": {
+      "dir": "ibm-plex-mono",
+      "files": [
+        {
+          "file": "latin-400-normal.woff2",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7",
+          "bytes": 14708
+        },
+        {
+          "file": "latin-700-normal.woff2",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "4f84d86cfd060f4ded334358ff8a4c81d4db2ed5addd568359d693f44a87765a",
+          "bytes": 14908
+        }
+      ],
+      "license": "OFL.txt",
+      "package": "@fontsource/ibm-plex-mono@5.3.0"
+    }
+  }
+}

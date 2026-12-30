@@ -1,0 +1,38 @@
+# Adremai
+
+> O Adremai é seu cofundador de IA. Cria seu site, prospecta clientes por e-mail, responde mensagens e publica no X. Trabalha todas as noites. Em pré-lançamento. Lista gratuita.
+
+- Prospecção ativa e envio automático pelo e-mail da empresa
+- Respostas automáticas a e-mails
+- Publicação automática no X
+- Pesquisa de mercado com fontes
+- Nome e identidade visual
+- Criação e publicação de site com editor incluso
+- Documentos, tarefas, rotinas e plano da empresa
+- Turno da noite diário e painel de entregas
+
+Instagram e LinkedIn em breve.
+
+## Tecnologias
+
+Claude (Anthropic), Supabase, E2B, Trigger.dev e Next.js.
+
+## Páginas
+
+- [Página inicial](https://adremai.com/): o que é o Adremai, uma noite de trabalho e o painel de entregas.
+- [Lista de pré-lançamento](https://adremai.com/inscricao): inscrição gratuita por e-mail para receber o aviso de lançamento.
+- [Política de Privacidade](https://adremai.com/privacidade): como o Adremai trata dados pessoais, conforme a LGPD.
+<!-- journal:inicio -->
+- [Sobre o Adremai](https://adremai.com/sobre): o que o Adremai é, a visão, como ele vai trabalhar para a sua empresa e quem está por trás.
+- [Adremai Journal](https://adremai.com/journal/): guias e ensaios para quem quer tirar uma empresa do papel.
+  - [Como estamos construindo o Adremai](https://adremai.com/journal/como-estamos-construindo-o-adremai): As decisões por trás do Adremai: resultado em vez de conversa, nada de sucesso sem prova, mostrar só o que funciona e o site no ar na hora.
+  - [Como conseguir os primeiros 100 clientes de uma startup](https://adremai.com/journal/como-conseguir-os-primeiros-100-clientes): Os primeiros 100 clientes não vêm de anúncio, e sim de contato direto, comunidades e trabalho manual. Um plano em três etapas: 1 a 10, 10 a 30 e 30 a 100.
+  - [Como automatizar a prospecção de clientes com inteligência artificial](https://adremai.com/journal/como-automatizar-a-prospeccao-de-clientes-com-ia): O que a IA já faz bem na prospecção (pesquisa, lista e mensagem), o que ainda pede uma pessoa e os cuidados com a LGPD antes do primeiro envio.
+  - [É possível construir uma empresa de uma pessoa só?](https://adremai.com/journal/e-possivel-construir-uma-empresa-de-uma-pessoa-so): Empresas de uma pessoa só existem e estão mais comuns. O que as torna viáveis, que modelos funcionam, onde está o limite e como se formalizar no Brasil.
+  - [Como criar uma startup sozinho em 2027](https://adremai.com/journal/como-criar-uma-startup-sozinho): Um roteiro para começar uma startup sem sócio: o que fazer em cada semana, o que delegar a ferramentas e onde quem começa sozinho costuma errar.
+  - [Como lançar um MVP sem saber programar](https://adremai.com/journal/como-lancar-um-mvp-sem-saber-programar): Um MVP é o menor teste capaz de mostrar se alguém paga. Cinco formatos que não exigem código, como escolher entre eles e o que medir na primeira semana.
+  - [Como criar uma identidade visual para sua startup](https://adremai.com/journal/como-criar-uma-identidade-visual-para-sua-startup): Identidade visual de startup não começa no logotipo, e sim em quem você atende. Seis passos, o kit mínimo para lançar e o que verificar antes de usar um nome.
+  - [Quanto custa criar uma startup em 2027?](https://adremai.com/journal/quanto-custa-criar-uma-startup): Os custos reais de começar uma startup no Brasil: o que é obrigatório, o que é opcional e o que dá para adiar, com valores oficiais e onde conferir cada um.
+  - [Como validar uma ideia de negócio antes de investir](https://adremai.com/journal/como-validar-uma-ideia-de-negocio-antes-de-investir): Validar é descobrir, com pouco dinheiro, se o problema existe, se alguém paga e se você alcança essas pessoas. Um método em quatro testes, com exemplos.
+  - [O que é um cofundador de inteligência artificial?](https://adremai.com/journal/o-que-e-um-cofundador-de-inteligencia-artificial): Cofundador de IA é o software que assume parte do trabalho de um sócio no começo de uma empresa. Veja o que ele faz, onde para e como avaliar um.
+<!-- journal:fim -->

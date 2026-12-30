@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "business": { "name": "Oficina Fio & Linha", "tagline": "Consertos de roupa com coleta no bairro", "description": "Ajustes, barras e reformas.", "contactEmail": "contato@fioelinha.example", "holderType": "PJ", "legalName": "Fio e Linha Consertos Ltda.", "document": "CNPJ 00.000.000/0001-00", "address": "Rua Exemplo, 100, São Paulo/SP" },
+  "pages": {
+    "hero": { "title": "Sua roupa de volta como nova", "subtitle": "Buscamos e entregamos no bairro.", "cta": "Pedir orçamento" },
+    "sections": [{ "title": "Como funciona", "body": "Você pede o orçamento.\n\nNós buscamos a peça." }],
+    "services": [{ "name": "Barras", "description": "Calças e saias." }, { "name": "Ajustes", "description": "Cintura e mangas." }]
+  },
+  "form": {
+    "title": "Peça um orçamento", "intro": "Conte o que precisa.", "purposeNotice": "Usamos estes dados só para responder ao seu pedido de orçamento.",
+    "submitLabel": "Enviar pedido", "successMessage": "Recebemos seu pedido e responderemos por e-mail.",
+    "fields": [
+      { "key": "nome", "label": "Nome", "type": "text", "required": true },
+      { "key": "email", "label": "E-mail", "type": "email", "required": true },
+      { "key": "telefone", "label": "Telefone", "type": "tel", "required": false },
+      { "key": "servico", "label": "Serviço", "type": "select", "required": true, "options": ["Barras", "Ajustes"] },
+      { "key": "mensagem", "label": "Mensagem", "type": "textarea", "required": true }
+    ]
+  },
+  "statuses": [{ "key": "novo", "label": "Novo" }, { "key": "em_atendimento", "label": "Em atendimento" }, { "key": "concluido", "label": "Concluído" }],
+  "theme": { "primary": "#1d4ed8", "primaryText": "#ffffff", "background": "#ffffff", "text": "#111827", "accent": "#b45309" },
+  "privacy": { "controller": "Fio e Linha Consertos Ltda.", "contactEmail": "privacidade@fioelinha.example", "dpo": null, "retentionDays": 180, "accessLogRetentionDays": 183 },
+  "analytics": { "enabled": false, "scriptUrl": null },
+  "legalDraftNotice": "documento gerado automaticamente; precisa de revisão jurídica antes de valer como versão final."
+}
