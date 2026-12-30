@@ -2,9 +2,9 @@
 
 Describe your business once. Adremai turns that conversation into a website, a brand identity and a plan for finding your first customers.
 
-[![Adremai — Enquanto você vive, seu cofundador trabalha.](public/brand/og.png)](https://adremai.com/)
+[![Adremai — Enquanto você vive, seu cofundador trabalha.](public/brand/og.png)](#how-it-works)
 
-**[Explore Adremai](https://adremai.com/)** · [Read the journal](https://adremai.com/journal/) · [Commercial licensing](#licensing)
+**[Run locally](#run-locally)** · [How it works](#how-it-works) · [Commercial licensing](#licensing)
 
 Say you're building a scheduling tool for independent photographers. Halfway through, you decide to focus on wedding studios instead. Tell Adremai in the same conversation. It records the decision, works out which parts of the project depend on it and revisits those parts. You can see what changed and edit the site yourself.
 
@@ -49,9 +49,9 @@ npm test
 
 The test suite starts a temporary PostgreSQL instance. Campaign audio and private production files are excluded from this repository. Tests for those recordings are opt-in with `CAMPAIGN_MEDIA=1`.
 
-## Launch status
+## Project status
 
-The site builder, editor, brand documents and task system are implemented. Before opening the hosted service to new founders, we're validating Google sign-in, custom-domain publishing, email delivery and billing together, from the first conversation through a live customer site.
+Adremai is available as source code only. I won’t be launching a hosted service. You can run the site builder, editor and task system locally and connect your own providers using the setup instructions above.
 
 ## Licensing
 
