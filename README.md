@@ -4,7 +4,7 @@ Describe your business once. Adremai turns that conversation into a website, a b
 
 [![Adremai — Enquanto você vive, seu cofundador trabalha.](public/brand/og.png)](https://adremai.com/)
 
-**[Explore Adremai](https://adremai.com/)** · [Read the journal](https://adremai.com/journal/)
+**[Explore Adremai](https://adremai.com/)** · [Read the journal](https://adremai.com/journal/) · [Commercial licensing](#licensing)
 
 Say you're building a scheduling tool for independent photographers. Halfway through, you decide to focus on wedding studios instead. Tell Adremai in the same conversation. It records the decision, works out which parts of the project depend on it and revisits those parts. You can see what changed and edit the site yourself.
 
@@ -52,3 +52,9 @@ The test suite starts a temporary PostgreSQL instance. Campaign audio and privat
 ## Launch status
 
 The site builder, editor, brand documents and task system are implemented. Before opening the hosted service to new founders, we're validating Google sign-in, custom-domain publishing, email delivery and billing together, from the first conversation through a live customer site.
+
+## Licensing
+
+You can study, modify and share Adremai for noncommercial purposes under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+**Building a paid product or hosting Adremai for customers?** Commercial uses outside the [permitted purposes](https://polyformproject.org/licenses/noncommercial/1.0.0) require a separate paid license. [Email Bernardo Beckman](mailto:adremai.cofounder@gmail.com?subject=Adremai%20commercial%20license) with a short description of your product and how you plan to use Adremai to request a quote.
